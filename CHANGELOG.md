@@ -49,6 +49,8 @@ playground and can change or break at any time without an entry here.
   layer says, each turned the way the line goes there. A `Layout` written as a struct literal
   now needs `symbol_spacing`, or `..Default::default()`.
 * `egui` updated to 0.38.
+* `TiledSource` and `Source` are `Send + Sync`, so that `HttpTiles`, `PmTiles` and
+  `StyledSources` are again, as they were before 0.66.0.
 
 ## 0.66.0
 
